@@ -2,7 +2,7 @@ export const faqsData = [
   {
     id: 1,
     question: "How do I book a cab with HillWay Cabs?",
-    answer: "Click 'WhatsApp Enquiry' or 'Call Now' on any route, or use our Quick Booking form. We confirm availability instantly."
+    answer: "Click 'Book Ride' on WhatsApp or 'Call Now' on any route to connect directly with our 24x7 dispatch team. We confirm availability instantly."
   },
   {
     id: 2,
@@ -32,7 +32,7 @@ export const faqsData = [
   {
     id: 7,
     question: "What types of vehicles are available in your fleet?",
-    answer: "We offer Sedans (Dzire/Etios), 6-seater MPVs (Ertiga), Luxury SUVs (Innova Crysta), and Tempo Travellers."
+    answer: "We offer Executive Sedans (Swift Dzire / Wagon-R), Comfort MPVs (Ertiga / Mahindra Xylo), Premium SUVs (Innova Crysta / Innova), and 7-Seater Hill SUVs (Tata Sumo / Mahindra Bolero)."
   },
   {
     id: 8,

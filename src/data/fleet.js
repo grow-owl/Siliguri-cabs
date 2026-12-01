@@ -2,46 +2,46 @@ export const fleetData = [
   {
     id: "sedan",
     category: "Executive Sedan",
-    models: "Swift Dzire, Toyota Etios or similar",
+    models: "Swift Dzire / Wagon-R",
     capacity: "4 Passengers",
     luggage: "2 Medium Bags + Hand Luggage",
     idealFor: "Couples, solo corporate executives, and small families",
     badge: "Budget Friendly",
     features: ["Dual A/C with Heater", "Comfortable Reclining Seats", "Music System / Phone Charger", "High City & Hill Efficiency"],
-    image: "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=600&q=80"
+    images: ["/images/fleet/dzire.jpg", "/images/fleet/wagonr.jpg"]
   },
   {
     id: "ertiga",
     category: "Comfort MPV",
-    models: "Maruti Suzuki Ertiga / XL6",
+    models: "Maruti Suzuki Ertiga / Mahindra Xylo",
     capacity: "6 Passengers",
     luggage: "3 Medium Bags + Hand Luggage",
     idealFor: "Families, small tour groups needing luggage flexibility",
     badge: "Most Popular",
     features: ["Roof Luggage Carrier", "Rear A/C Vents", "Foldable 3rd Row", "Smooth Mountain Suspension"],
-    image: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=600&q=80"
+    images: ["/images/fleet/ertiga.jpg", "/images/fleet/xylo.jpg"]
   },
   {
     id: "innova",
     category: "Premium SUV",
-    models: "Toyota Innova Crysta",
+    models: "Toyota Innova Crysta / Innova",
     capacity: "6 to 7 Passengers",
     luggage: "4 Large Bags + Luggage Carrier",
     idealFor: "VIP corporate travel, luxury mountain holiday, rough terrain safety",
     badge: "Luxury & Hill King",
     features: ["Captain Leather Seats", "High Ground Clearance & Power", "Individual Climate Control", "Spacious Armrests & USB Charging"],
-    image: "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=600&q=80"
+    image: "/images/fleet/innova-crysta.jpg"
   },
   {
-    id: "scorpio",
+    id: "sumo-bolero",
     category: "7-Seater Hill SUV",
-    models: "Mahindra Scorpio / Xylo",
+    models: "Tata Sumo / Mahindra Bolero",
     capacity: "7 Passengers",
     luggage: "4 Large Bags + Roof Carrier",
     idealFor: "Steep mountain passes, family adventures, and group hill tours",
     badge: "7-Seater Hill SUV",
-    features: ["High Ground Clearance", "Powerful 4WD / Hill Torque", "Spacious 7-Seater Cabin", "Roof Luggage Carrier"],
-    image: "https://commons.wikimedia.org/wiki/Special:FilePath/Mahindra_Scorpio.jpg?width=800"
+    features: ["High Ground Clearance", "Powerful Hill Torque", "Spacious 7-Seater Cabin", "Roof Luggage Carrier"],
+    images: ["/images/fleet/sumo.jpg", "/images/fleet/bolero.jpg"]
   }
 ];
 
